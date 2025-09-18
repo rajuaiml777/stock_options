@@ -1,0 +1,11 @@
+# Core scientific/data libraries required by the Bear Put Spread generators
+# Pin to broadly compatible version ranges (adjust/freeze exact versions if needed)
+
+numpy>=1.21,<3.0
+pandas>=1.5,<3.0
+matplotlib>=3.5,<4.0
+
+# Optional (uncomment if you later add notebook display helpers)
+# jupyter
+# ipykernel
+# caas_jupyter_tools  # only if that package is actually available in your environment
