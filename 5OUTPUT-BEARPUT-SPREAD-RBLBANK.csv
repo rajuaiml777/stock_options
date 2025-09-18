@@ -1,0 +1,3 @@
+Underlying,Spot,Leg,Transaction Type,Option Type,Strike,Premium,Qty,Net (Credit-Debit),NetType,Spread,Breakeven,MaxProfit,MaxLoss,Security
+RBLBANK,262.1,1,BUY,PE,245.0,3.0,1,1.0,Credit,5.0,N/A,6.0,0.0,RBLBANK25AUG245PE
+RBLBANK,262.1,2,SELL,PE,240.0,4.0,1,1.0,Credit,5.0,N/A,6.0,0.0,RBLBANK25AUG240PE
